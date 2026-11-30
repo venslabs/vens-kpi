@@ -1,0 +1,18 @@
+{
+  "aggregate": "66c2932db9482777ffb5ac7ef0812b8588e39a480e8e47922b45921bdf184eb0",
+  "files": {
+    "rules/draw.json": "a4d4b989295105e077e057af802a51c47b6dd9ec209ab61922f782379d9ee2fe",
+    "rules/inv-spec.json": "f9f08a7ae47260d06fc5bc735953d7f61a84eb16924755489c354c76c445399a",
+    "rules/paraphrase-rules.md": "6d5316ddd55d69d6f1bd0a895526ae2f8ee1354d20dc1deaba44a1681581ca8f",
+    "rules/plants.json": "c908d9e3695a9bad832cb1e5cce530214fbfd719a1ee40123d130eec67863c88",
+    "rules/rubric.md": "0b9639be6f2a1bf3d251e2f64e11e4d38440f5ed3b4cb25fbc88a0d4410181ee",
+    "tests/test_inv.py": "f212e16e73654715d8caea7e0b2b41c44eb3339a95f437b1a4e95ccc3edfa2c5",
+    "tools/inv_build.py": "e61201ee4611f9b65cb777dd87cc7f14f3ebafef9858876cc1992c042ed7a0be",
+    "tools/inv_draw.py": "3221971fe4fe0f6c207a92d229a69780b149d794760959e675cf79eb2c57a40a",
+    "tools/invlib.py": "7922d0c85670f0af80c9b1805a4afebc57d7d13d2f8b554175778c8c1b5825a5",
+    "tools/paraphrase_check.py": "10d73e1d815a5030b50004935948aa636daa46307bc665a757534d0494236bee",
+    "tools/rubric_screen.py": "6a206cb28b23573e33f82a9de1961ff3468dc5e7f60fe11cef9ec186832d4f66"
+  },
+  "format": "vens-kpi/1.0/commitments",
+  "set": "inv-prep-v0.7.0-c3"
+}
