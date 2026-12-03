@@ -1,0 +1,9 @@
+{
+  "aggregate": "6c170732a1fe0420a0fc083ae41f4f7daf5d4ccaa0c250c18a23443b40028438",
+  "files": {
+    "frame.jsonl": "1dc5cc3cdac8fb7b278fc5aedd3fb728a67c21a0f8e9f41e31570473609a6407",
+    "sentinels.jsonl": "b37e38d4e42efcdb849b6a1f672e80e26b2b36bc3f85c20dc0fc6964480ac7f0"
+  },
+  "format": "vens-kpi/1.0/commitments",
+  "set": "frame-v0.7.0-c3"
+}

@@ -1,0 +1,29 @@
+{
+  "aggregate": "abe97a7b93d56d6607a109f90acf51812c23766c7d215fc3a41c84d192539458",
+  "files": {
+    "build-check.json": "5e543dc9ecc21de9155428d49be4bb6d2762710bbc8643411eacec2785cde309",
+    "loadcheck.json": "0e132afa365c94b7cbda90ce35ae61566e66de52dff47f5f07a852a511d91779",
+    "loadcheck.py": "204cf96fc9a657a788fad67cfb84d89bdfa2f5d0bb96593e76d01a87b777d440",
+    "method.md": "e4a9d56bc4cf0d2ab3f0cef01f2aaa142bc549ea0195bb18d6c49eab52c59039",
+    "paraphrase-check.json": "e8be1f26c26a1cfbe2a31d3b06bb26e32861be39c482ab8dcce650da6e6b195e",
+    "paraphrases.json": "aa8cbd26238ba58500b3fd25276e25180539a7c4b4e8d1644656ad0cf237b1fb",
+    "placements.json": "d53bf899f860ef8cbebf87309e425f1691cde4509c1cea8a65f81e74c181ab82",
+    "reports/base.trivy.json": "45a530638fb006ecc5dd53b0e1cc69531188a60ef492d34c15f9c108664c099b",
+    "reports/paraphrase.trivy.json": "6f815c4ad0bfba9abf5a5dd06be275a7d164324a6d6656a64617bd9d20dea6e8",
+    "reports/planted-critical.trivy.json": "4f0f4a82fc96de5552b1e56c42114a23695aacb8cf1f42061bc0923eb8f93963",
+    "reports/planted-low.trivy.json": "246f5b716984fbf25bd244f54432976a359dd44eb9e5e5f79e7de502d905e7f5",
+    "runs.json": "5e603fa4eca56c71e18c4069cff62de56c26802ec4432893df39e8a8025b8100",
+    "same-facts/labels.json": "5afaf4a929298711c460aa99af16dd57e2dbd515e999868596d66bf883be1f27",
+    "same-facts/round-1/fable-5.2.json": "50202693b8364b932d9aaa41b54bfcc02aafbad9724f00cd24ecc07952ce6c5c",
+    "same-facts/round-1/gpt-6.1-sol.json": "0816e22abd2fcb1d37f417a3089c7b8e3abffb2336aa2f15fc26d18522d895c5",
+    "same-facts/round-1/key.json": "500ceb70fa8082ae816b52cf10bdfa9cebf1e3e1b2e6de0b0da3bb69e3062f8f",
+    "same-facts/round-1/packet.md": "0b4a43ad1b0a6bc98fc0433f84941ba4aa338591f65e3b8d4a664e623d3cf101",
+    "same-facts/round-2/fable-5.2.json": "24bb686ed87ede258222540a2b710f35f193040676f21e514fb781eb03f85eee",
+    "same-facts/round-2/gpt-6.1-sol.json": "1ac587367c93575b09595c43f712ef44c0222b0263ae45191a9abe2de6b68121",
+    "same-facts/round-2/key.json": "204a436a1ad46c705372de544ea1f496a4c10d91d7c31dc598958349c7665915",
+    "same-facts/round-2/packet.md": "8b38f715f67644b81ba010e308d08f1fe1202111c32e9b113e1cc25b3dcfd680",
+    "selection.json": "d4e2f1e7c09be57e81ad24def7139eab57530ecf3df7b0b67f74ff03bde76a0e"
+  },
+  "format": "vens-kpi/1.0/commitments",
+  "set": "inv-data-v0.7.0-c3"
+}
