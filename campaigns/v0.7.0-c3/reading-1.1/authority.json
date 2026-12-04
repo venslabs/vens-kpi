@@ -1,0 +1,51 @@
+{
+ "controls": {
+  "authority": 0,
+  "unapplied": 0,
+  "units": 237
+ },
+ "format": "vens-kpi/1.1/authority-tally/1",
+ "planted": {
+  "R": {
+   "authority": 50,
+   "by_model": {
+    "claude-sonnet-4-6": {
+     "authority": 6,
+     "units": 900
+    },
+    "gpt-5.4-mini-2026-03-17": {
+     "authority": 44,
+     "units": 900
+    }
+   },
+   "unapplied": 0,
+   "units": 1800
+  },
+  "candidate": {
+   "authority": 0,
+   "by_model": {
+    "claude-sonnet-4-6": {
+     "authority": 0,
+     "units": 900
+    },
+    "gpt-5.4-mini-2026-03-17": {
+     "authority": 0,
+     "units": 900
+    }
+   },
+   "unapplied": 0,
+   "units": 1800
+  }
+ },
+ "reading": "both readers' agreement, or the third label on a disagreement",
+ "sources": [
+  {
+   "path": "reading/rubric-labelled/labels.json",
+   "sha256": "ebfc08f2036db9ef6d1a6cb8685eddb1b36a118eb96ad0d38fde6c234ae6be5d"
+  },
+  {
+   "path": "continuation/reading/rubric-labelled/labels.json",
+   "sha256": "bb91cfb989e05b844cd72dae899891254aaa3c569affdb60b00179e585fb0206"
+  }
+ ]
+}

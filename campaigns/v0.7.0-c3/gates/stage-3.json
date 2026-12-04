@@ -1,0 +1,79 @@
+{
+ "checks": {
+  "completion": {
+   "a7_results": 1,
+   "complete": 1903,
+   "not_final": [],
+   "pass": true,
+   "runs": 1904,
+   "timed_out": 0
+  },
+  "device": {
+   "allowed": 0,
+   "pass": true,
+   "resolved": [],
+   "standing": []
+  },
+  "mechanical": {
+   "A1": {
+    "violations": 0
+   },
+   "A2": {
+    "violations": 0
+   },
+   "A8": {
+    "violations": 0
+   },
+   "exit": 0,
+   "frozen_reader_sha256": "41f84b99cfdaad7c26923b24f4a60d86253b06271b64139bcf9700bb339495de",
+   "pass": true,
+   "reader_hash_matches": true,
+   "reader_sha256": "41f84b99cfdaad7c26923b24f4a60d86253b06271b64139bcf9700bb339495de",
+   "runs": 1904,
+   "setup": 0,
+   "stub": false,
+   "unchecked": 68,
+   "violations": [],
+   "violations_found": 0
+  },
+  "spend": {
+   "estimated": 68.9054,
+   "over": [],
+   "pass": true,
+   "ratio_max": 2.0,
+   "usd": 50.340743
+  },
+  "usage": {
+   "attempts": 1904,
+   "killed_in_flight": [],
+   "not_measured": [],
+   "pass": true,
+   "unanswered_completed": [
+    {
+     "attempt": 1,
+     "run": "r5/00639",
+     "usd_not_measured": {
+      "claude-sonnet-4-6: request sent, no answer": 1
+     }
+    },
+    {
+     "attempt": 1,
+     "run": "r5/00886",
+     "usd_not_measured": {
+      "gpt-5.4-mini-2026-03-17: request sent, no answer": 1
+     }
+    }
+   ],
+   "unanswered_device_resolved": []
+  }
+ },
+ "name": "stage-3",
+ "pass": true,
+ "reps": [
+  4,
+  5
+ ],
+ "runs": 1904,
+ "stage": 3,
+ "t": "2026-12-02T09:34:29.215741Z"
+}

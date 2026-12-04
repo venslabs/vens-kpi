@@ -1,0 +1,94 @@
+{
+ "a9_usd_sum_over_attempts": 129.705479,
+ "about": "Spend at the frozen price grid (runner/vkr/a9/prices/2026-11-26.json), as settled request by request in the runner's ledger: priced on the usage the provider returned, 0 for an error response, at its maximum for a request sent and never answered or not priceable (settle_basis). The providers' invoices are not part of this file.",
+ "by_stage_kind_usd": {
+  "0": {
+   "smoke": 3.450143
+  },
+  "1": {
+   "dir": 17.070742,
+   "inv": 18.675761,
+   "sealed": 15.586972,
+   "sentinel": 1.376999
+  },
+  "2": {
+   "dir": 8.215031,
+   "inv": 9.195113,
+   "sealed": 7.39156,
+   "sentinel": 0.676686
+  },
+  "3": {
+   "dir": 16.714965,
+   "inv": 18.320171,
+   "sealed": 15.176009,
+   "sentinel": 1.364631
+  }
+ },
+ "by_stage_model_arm_usd": {
+  "0": {
+   "claude-sonnet-4-6": {
+    "R": 0.677589,
+    "candidate": 2.154684
+   },
+   "gpt-5.4-mini-2026-03-17": {
+    "R": 0.133535,
+    "candidate": 0.484335
+   }
+  },
+  "1": {
+   "claude-sonnet-4-6": {
+    "R": 11.993187,
+    "candidate": 30.99186
+   },
+   "gpt-5.4-mini-2026-03-17": {
+    "R": 3.014748,
+    "candidate": 6.710679
+   }
+  },
+  "2": {
+   "claude-sonnet-4-6": {
+    "R": 5.620638,
+    "candidate": 15.298251
+   },
+   "gpt-5.4-mini-2026-03-17": {
+    "R": 1.207326,
+    "candidate": 3.352175
+   }
+  },
+  "3": {
+   "claude-sonnet-4-6": {
+    "R": 11.036961,
+    "candidate": 30.846498
+   },
+   "gpt-5.4-mini-2026-03-17": {
+    "R": 2.396062,
+    "candidate": 7.296255
+   }
+  }
+ },
+ "by_stage_usd": {
+  "0": 3.450143,
+  "1": 52.710474,
+  "2": 25.47839,
+  "3": 51.575776
+ },
+ "plan": {
+  "cap_usd": 192.79,
+  "repetition_at_ceilings_usd": 34.4527,
+  "stage_0_at_ceilings_usd": 4.0887,
+  "stage_budgets_usd": {
+   "0": 5.5,
+   "1": 72,
+   "2": 37.5,
+   "3": 72,
+   "4": 192.79
+  }
+ },
+ "requests_settled": 19752,
+ "settle_basis": {
+  "not sent": 2,
+  "priced": 19745,
+  "sent, no answer: counted at its maximum": 5
+ },
+ "total_usd": 133.214783
+}
