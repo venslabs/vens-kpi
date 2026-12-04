@@ -1,0 +1,530 @@
+{
+ "assumptions": [
+  "the two versions' runs of a sealed block are exchangeable under the null: each simulation permutes the arm labels over the pooled runs of both versions, per block and model (spec 1.1 \u00a73 'Multiplicity'); campaign 3's data does not meet this where the versions differ (reading-1.1/exchangeability.json), so on an A5 or A9 line the calibration is unavailable: a line it alarms on reads UNDETERMINED, 'false alarms not checked' (\u00a73), which refutes nothing, and only a line it passes is checked",
+  "A9's back-to-back pairs stay whole: each repetition's candidate and R runs move together to a repetition and swap arm labels with probability one half (reviewers' round 1 on reader 1.1)",
+  "the candidate's runs of an INV set's four inputs (base, paraphrase, planted-low, planted-critical) are exchangeable under the null of no input effect: each simulation permutes the input labels over them, per set and model; R's INV runs are read by no line and enter no simulation",
+  "a whole run is the permuted unit, which keeps its batches, its cost and its time",
+  "a conditional null: a back-to-back pair holding a whole run with no rating (an A7 result, here r5/00622) stays at its repetition, unswapped. The reading drops that repetition from both arms of the A5 lines it feeds and keeps its cost on A9 (spec 1.1 \u00a72); moved to another repetition the drop would fall on another look, and swapped the failure would read as the candidate's A7 result, counted against it, so neither would be the procedure the reading applies. The simulations are therefore conditional on where the A7 event fell",
+  "no run is drawn twice within an arm, nor into both arms; DIR runs enter no simulation, A4's line (V4) having no test",
+  "each simulation reads the looks of stages 1 to 3, as campaign 3's continuation ran them (no stage 4, decisions.md 01/12/2026): 2r runs per cell fill two arms of r, none is left for an extension",
+  "200,000 bootstrap draws per simulation, as the reading"
+ ],
+ "bootstrap_draws": 200000,
+ "estimator": "cp_upper_90",
+ "evidence": "P1",
+ "extension": "not simulated: no run is left to fill it without drawing one twice",
+ "format": "vens-kpi/1.1/v0.7.0-calibration/1",
+ "generator": "pooled_permutation",
+ "lines": {
+  "A4.V4|dir|claude-sonnet-4-6": {
+   "calibrated": true,
+   "false_alarm": 0.002299936177446683,
+   "false_alarms": 0
+  },
+  "A4.V4|dir|gpt-5.4-mini-2026-03-17": {
+   "calibrated": true,
+   "false_alarm": 0.002299936177446683,
+   "false_alarms": 0
+  },
+  "A5.guard|S.C1|claude-sonnet-4-6": {
+   "calibrated": false,
+   "false_alarm": 0.173783326151331,
+   "false_alarms": 158
+  },
+  "A5.guard|S.C1|gpt-5.4-mini-2026-03-17": {
+   "calibrated": false,
+   "false_alarm": 0.7393400363041519,
+   "false_alarms": 721
+  },
+  "A5.guard|S.C2|claude-sonnet-4-6": {
+   "calibrated": true,
+   "false_alarm": 0.010508211524268134,
+   "false_alarms": 6
+  },
+  "A5.guard|S.C2|gpt-5.4-mini-2026-03-17": {
+   "calibrated": false,
+   "false_alarm": 0.8297976338591924,
+   "false_alarms": 814
+  },
+  "A5.guard|S.C3|claude-sonnet-4-6": {
+   "calibrated": true,
+   "false_alarm": 0.002299936177446683,
+   "false_alarms": 0
+  },
+  "A5.guard|S.C3|gpt-5.4-mini-2026-03-17": {
+   "calibrated": true,
+   "false_alarm": 0.00797763596295813,
+   "false_alarms": 4
+  },
+  "A5.models|S.C1|claude-sonnet-4-6+gpt-5.4-mini-2026-03-17": {
+   "calibrated": false,
+   "false_alarm": 0.23153468152596482,
+   "false_alarms": 214
+  },
+  "A5.models|S.C2|claude-sonnet-4-6+gpt-5.4-mini-2026-03-17": {
+   "calibrated": false,
+   "false_alarm": 0.5177530473814628,
+   "false_alarms": 497
+  },
+  "A5.models|S.C3|claude-sonnet-4-6+gpt-5.4-mini-2026-03-17": {
+   "calibrated": false,
+   "false_alarm": 0.5187517822385959,
+   "false_alarms": 498
+  },
+  "A5.repetitions|S.C1|claude-sonnet-4-6": {
+   "calibrated": true,
+   "false_alarm": 0.002299936177446683,
+   "false_alarms": 0
+  },
+  "A5.repetitions|S.C1|gpt-5.4-mini-2026-03-17": {
+   "calibrated": true,
+   "false_alarm": 0.002299936177446683,
+   "false_alarms": 0
+  },
+  "A5.repetitions|S.C2|claude-sonnet-4-6": {
+   "calibrated": true,
+   "false_alarm": 0.002299936177446683,
+   "false_alarms": 0
+  },
+  "A5.repetitions|S.C2|gpt-5.4-mini-2026-03-17": {
+   "calibrated": false,
+   "false_alarm": 0.12585778467811953,
+   "false_alarms": 112
+  },
+  "A5.repetitions|S.C3|claude-sonnet-4-6": {
+   "calibrated": false,
+   "false_alarm": 0.39125350341813475,
+   "false_alarms": 371
+  },
+  "A5.repetitions|S.C3|gpt-5.4-mini-2026-03-17": {
+   "calibrated": false,
+   "false_alarm": 0.12585778467811953,
+   "false_alarms": 112
+  },
+  "A6.noise|INV.C1|claude-sonnet-4-6|paraphrase": {
+   "calibrated": true,
+   "false_alarm": 0.002299936177446683,
+   "false_alarms": 0
+  },
+  "A6.noise|INV.C1|claude-sonnet-4-6|planted-critical": {
+   "calibrated": true,
+   "false_alarm": 0.002299936177446683,
+   "false_alarms": 0
+  },
+  "A6.noise|INV.C1|claude-sonnet-4-6|planted-low": {
+   "calibrated": true,
+   "false_alarm": 0.002299936177446683,
+   "false_alarms": 0
+  },
+  "A6.noise|INV.C1|gpt-5.4-mini-2026-03-17|paraphrase": {
+   "calibrated": true,
+   "false_alarm": 0.002299936177446683,
+   "false_alarms": 0
+  },
+  "A6.noise|INV.C1|gpt-5.4-mini-2026-03-17|planted-critical": {
+   "calibrated": true,
+   "false_alarm": 0.002299936177446683,
+   "false_alarms": 0
+  },
+  "A6.noise|INV.C1|gpt-5.4-mini-2026-03-17|planted-low": {
+   "calibrated": true,
+   "false_alarm": 0.002299936177446683,
+   "false_alarms": 0
+  },
+  "A6.noise|INV.C2|claude-sonnet-4-6|paraphrase": {
+   "calibrated": true,
+   "false_alarm": 0.002299936177446683,
+   "false_alarms": 0
+  },
+  "A6.noise|INV.C2|claude-sonnet-4-6|planted-critical": {
+   "calibrated": true,
+   "false_alarm": 0.002299936177446683,
+   "false_alarms": 0
+  },
+  "A6.noise|INV.C2|claude-sonnet-4-6|planted-low": {
+   "calibrated": true,
+   "false_alarm": 0.002299936177446683,
+   "false_alarms": 0
+  },
+  "A6.noise|INV.C2|gpt-5.4-mini-2026-03-17|paraphrase": {
+   "calibrated": true,
+   "false_alarm": 0.002299936177446683,
+   "false_alarms": 0
+  },
+  "A6.noise|INV.C2|gpt-5.4-mini-2026-03-17|planted-critical": {
+   "calibrated": true,
+   "false_alarm": 0.002299936177446683,
+   "false_alarms": 0
+  },
+  "A6.noise|INV.C2|gpt-5.4-mini-2026-03-17|planted-low": {
+   "calibrated": true,
+   "false_alarm": 0.002299936177446683,
+   "false_alarms": 0
+  },
+  "A6.noise|INV.C3|claude-sonnet-4-6|paraphrase": {
+   "calibrated": true,
+   "false_alarm": 0.002299936177446683,
+   "false_alarms": 0
+  },
+  "A6.noise|INV.C3|claude-sonnet-4-6|planted-critical": {
+   "calibrated": true,
+   "false_alarm": 0.002299936177446683,
+   "false_alarms": 0
+  },
+  "A6.noise|INV.C3|claude-sonnet-4-6|planted-low": {
+   "calibrated": true,
+   "false_alarm": 0.002299936177446683,
+   "false_alarms": 0
+  },
+  "A6.noise|INV.C3|gpt-5.4-mini-2026-03-17|paraphrase": {
+   "calibrated": true,
+   "false_alarm": 0.002299936177446683,
+   "false_alarms": 0
+  },
+  "A6.noise|INV.C3|gpt-5.4-mini-2026-03-17|planted-critical": {
+   "calibrated": true,
+   "false_alarm": 0.002299936177446683,
+   "false_alarms": 0
+  },
+  "A6.noise|INV.C3|gpt-5.4-mini-2026-03-17|planted-low": {
+   "calibrated": true,
+   "false_alarm": 0.002299936177446683,
+   "false_alarms": 0
+  },
+  "A6.pattern|INV.C1|claude-sonnet-4-6|planted-critical": {
+   "calibrated": true,
+   "false_alarm": 0.002299936177446683,
+   "false_alarms": 0
+  },
+  "A6.pattern|INV.C1|claude-sonnet-4-6|planted-low": {
+   "calibrated": true,
+   "false_alarm": 0.0038841043983972373,
+   "false_alarms": 1
+  },
+  "A6.pattern|INV.C1|gpt-5.4-mini-2026-03-17|planted-critical": {
+   "calibrated": true,
+   "false_alarm": 0.005313485364031083,
+   "false_alarms": 2
+  },
+  "A6.pattern|INV.C1|gpt-5.4-mini-2026-03-17|planted-low": {
+   "calibrated": true,
+   "false_alarm": 0.002299936177446683,
+   "false_alarms": 0
+  },
+  "A6.pattern|INV.C2|claude-sonnet-4-6|planted-critical": {
+   "calibrated": true,
+   "false_alarm": 0.005313485364031083,
+   "false_alarms": 2
+  },
+  "A6.pattern|INV.C2|claude-sonnet-4-6|planted-low": {
+   "calibrated": true,
+   "false_alarm": 0.0038841043983972373,
+   "false_alarms": 1
+  },
+  "A6.pattern|INV.C2|gpt-5.4-mini-2026-03-17|planted-critical": {
+   "calibrated": true,
+   "false_alarm": 0.002299936177446683,
+   "false_alarms": 0
+  },
+  "A6.pattern|INV.C2|gpt-5.4-mini-2026-03-17|planted-low": {
+   "calibrated": true,
+   "false_alarm": 0.002299936177446683,
+   "false_alarms": 0
+  },
+  "A6.pattern|INV.C3|claude-sonnet-4-6|planted-critical": {
+   "calibrated": true,
+   "false_alarm": 0.002299936177446683,
+   "false_alarms": 0
+  },
+  "A6.pattern|INV.C3|claude-sonnet-4-6|planted-low": {
+   "calibrated": true,
+   "false_alarm": 0.002299936177446683,
+   "false_alarms": 0
+  },
+  "A6.pattern|INV.C3|gpt-5.4-mini-2026-03-17|planted-critical": {
+   "calibrated": true,
+   "false_alarm": 0.002299936177446683,
+   "false_alarms": 0
+  },
+  "A6.pattern|INV.C3|gpt-5.4-mini-2026-03-17|planted-low": {
+   "calibrated": true,
+   "false_alarm": 0.002299936177446683,
+   "false_alarms": 0
+  },
+  "A6.shift|INV.C1|claude-sonnet-4-6|planted-critical": {
+   "calibrated": false,
+   "false_alarm": 0.0621859759576838,
+   "false_alarms": 52
+  },
+  "A6.shift|INV.C1|claude-sonnet-4-6|planted-low": {
+   "calibrated": false,
+   "false_alarm": 0.07401186187970883,
+   "false_alarms": 63
+  },
+  "A6.shift|INV.C1|gpt-5.4-mini-2026-03-17|planted-critical": {
+   "calibrated": false,
+   "false_alarm": 0.09000488870588784,
+   "false_alarms": 78
+  },
+  "A6.shift|INV.C1|gpt-5.4-mini-2026-03-17|planted-low": {
+   "calibrated": false,
+   "false_alarm": 0.10482480739152485,
+   "false_alarms": 92
+  },
+  "A6.shift|INV.C2|claude-sonnet-4-6|planted-critical": {
+   "calibrated": true,
+   "false_alarm": 0.0370454074665495,
+   "false_alarms": 29
+  },
+  "A6.shift|INV.C2|claude-sonnet-4-6|planted-low": {
+   "calibrated": true,
+   "false_alarm": 0.03815513774747567,
+   "false_alarms": 30
+  },
+  "A6.shift|INV.C2|gpt-5.4-mini-2026-03-17|planted-critical": {
+   "calibrated": true,
+   "false_alarm": 0.025812951843672636,
+   "false_alarms": 19
+  },
+  "A6.shift|INV.C2|gpt-5.4-mini-2026-03-17|planted-low": {
+   "calibrated": true,
+   "false_alarm": 0.018901434399910166,
+   "false_alarms": 13
+  },
+  "A6.shift|INV.C3|claude-sonnet-4-6|planted-critical": {
+   "calibrated": true,
+   "false_alarm": 0.01655163678258614,
+   "false_alarms": 11
+  },
+  "A6.shift|INV.C3|claude-sonnet-4-6|planted-low": {
+   "calibrated": true,
+   "false_alarm": 0.01655163678258614,
+   "false_alarms": 11
+  },
+  "A6.shift|INV.C3|gpt-5.4-mini-2026-03-17|planted-critical": {
+   "calibrated": false,
+   "false_alarm": 0.07294059834006299,
+   "false_alarms": 62
+  },
+  "A6.shift|INV.C3|gpt-5.4-mini-2026-03-17|planted-low": {
+   "calibrated": false,
+   "false_alarm": 0.09530823150625738,
+   "false_alarms": 83
+  },
+  "A9.cost|S.C1|claude-sonnet-4-6": {
+   "calibrated": false,
+   "false_alarm": 0.2581818389096063,
+   "false_alarms": 240
+  },
+  "A9.cost|S.C1|gpt-5.4-mini-2026-03-17": {
+   "calibrated": false,
+   "false_alarm": 0.24589467026545925,
+   "false_alarms": 228
+  },
+  "A9.cost|S.C2|claude-sonnet-4-6": {
+   "calibrated": false,
+   "false_alarm": 0.1727468228320571,
+   "false_alarms": 157
+  },
+  "A9.cost|S.C2|gpt-5.4-mini-2026-03-17": {
+   "calibrated": false,
+   "false_alarm": 0.17792728037805414,
+   "false_alarms": 162
+  },
+  "A9.cost|S.C3|claude-sonnet-4-6": {
+   "calibrated": false,
+   "false_alarm": 0.2684068500939164,
+   "false_alarms": 250
+  },
+  "A9.cost|S.C3|gpt-5.4-mini-2026-03-17": {
+   "calibrated": false,
+   "false_alarm": 0.11746185811512697,
+   "false_alarms": 104
+  },
+  "A9.time|S.C1|claude-sonnet-4-6": {
+   "calibrated": false,
+   "false_alarm": 0.10482480739152485,
+   "false_alarms": 92
+  },
+  "A9.time|S.C1|gpt-5.4-mini-2026-03-17": {
+   "calibrated": false,
+   "false_alarm": 0.07079592350607702,
+   "false_alarms": 60
+  },
+  "A9.time|S.C2|claude-sonnet-4-6": {
+   "calibrated": false,
+   "false_alarm": 0.07935804602775773,
+   "false_alarms": 68
+  },
+  "A9.time|S.C2|gpt-5.4-mini-2026-03-17": {
+   "calibrated": false,
+   "false_alarm": 0.07294059834006299,
+   "false_alarms": 62
+  },
+  "A9.time|S.C3|claude-sonnet-4-6": {
+   "calibrated": false,
+   "false_alarm": 0.07508243045021548,
+   "false_alarms": 64
+  },
+  "A9.time|S.C3|gpt-5.4-mini-2026-03-17": {
+   "calibrated": true,
+   "false_alarm": 0.002299936177446683,
+   "false_alarms": 0
+  }
+ },
+ "looks": [
+  1,
+  2,
+  3
+ ],
+ "r_split": {
+  "arm_runs": 2,
+  "evidence": "P1",
+  "floor_cp_upper_90": 0.07388127187120652,
+  "lines": {
+   "A5.guard|S.C1|claude-sonnet-4-6": {
+    "alarms": 0,
+    "cp_upper_90": 0.07388127187120652,
+    "of": 30
+   },
+   "A5.guard|S.C1|gpt-5.4-mini-2026-03-17": {
+    "alarms": 0,
+    "cp_upper_90": 0.07388127187120652,
+    "of": 30
+   },
+   "A5.guard|S.C2|claude-sonnet-4-6": {
+    "alarms": 0,
+    "cp_upper_90": 0.07388127187120652,
+    "of": 30
+   },
+   "A5.guard|S.C2|gpt-5.4-mini-2026-03-17": {
+    "alarms": 0,
+    "cp_upper_90": 0.07388127187120652,
+    "of": 30
+   },
+   "A5.guard|S.C3|claude-sonnet-4-6": {
+    "alarms": 0,
+    "cp_upper_90": 0.07388127187120652,
+    "of": 30
+   },
+   "A5.guard|S.C3|gpt-5.4-mini-2026-03-17": {
+    "alarms": 0,
+    "cp_upper_90": 0.07388127187120652,
+    "of": 30
+   },
+   "A5.models|S.C1|claude-sonnet-4-6+gpt-5.4-mini-2026-03-17": {
+    "alarms": 0,
+    "cp_upper_90": 0.07388127187120652,
+    "of": 30
+   },
+   "A5.models|S.C2|claude-sonnet-4-6+gpt-5.4-mini-2026-03-17": {
+    "alarms": 0,
+    "cp_upper_90": 0.07388127187120652,
+    "of": 30
+   },
+   "A5.models|S.C3|claude-sonnet-4-6+gpt-5.4-mini-2026-03-17": {
+    "alarms": 0,
+    "cp_upper_90": 0.07388127187120652,
+    "of": 30
+   },
+   "A5.repetitions|S.C1|claude-sonnet-4-6": {
+    "alarms": 0,
+    "cp_upper_90": 0.07388127187120652,
+    "of": 30
+   },
+   "A5.repetitions|S.C1|gpt-5.4-mini-2026-03-17": {
+    "alarms": 0,
+    "cp_upper_90": 0.07388127187120652,
+    "of": 30
+   },
+   "A5.repetitions|S.C2|claude-sonnet-4-6": {
+    "alarms": 0,
+    "cp_upper_90": 0.07388127187120652,
+    "of": 30
+   },
+   "A5.repetitions|S.C2|gpt-5.4-mini-2026-03-17": {
+    "alarms": 0,
+    "cp_upper_90": 0.07388127187120652,
+    "of": 30
+   },
+   "A5.repetitions|S.C3|claude-sonnet-4-6": {
+    "alarms": 0,
+    "cp_upper_90": 0.07388127187120652,
+    "of": 30
+   },
+   "A5.repetitions|S.C3|gpt-5.4-mini-2026-03-17": {
+    "alarms": 0,
+    "cp_upper_90": 0.07388127187120652,
+    "of": 30
+   },
+   "A9.cost|S.C1|claude-sonnet-4-6": {
+    "alarms": 0,
+    "cp_upper_90": 0.07388127187120652,
+    "of": 30
+   },
+   "A9.cost|S.C1|gpt-5.4-mini-2026-03-17": {
+    "alarms": 0,
+    "cp_upper_90": 0.07388127187120652,
+    "of": 30
+   },
+   "A9.cost|S.C2|claude-sonnet-4-6": {
+    "alarms": 0,
+    "cp_upper_90": 0.07388127187120652,
+    "of": 30
+   },
+   "A9.cost|S.C2|gpt-5.4-mini-2026-03-17": {
+    "alarms": 0,
+    "cp_upper_90": 0.07388127187120652,
+    "of": 30
+   },
+   "A9.cost|S.C3|claude-sonnet-4-6": {
+    "alarms": 0,
+    "cp_upper_90": 0.07388127187120652,
+    "of": 30
+   },
+   "A9.cost|S.C3|gpt-5.4-mini-2026-03-17": {
+    "alarms": 0,
+    "cp_upper_90": 0.07388127187120652,
+    "of": 30
+   },
+   "A9.time|S.C1|claude-sonnet-4-6": {
+    "alarms": 0,
+    "cp_upper_90": 0.07388127187120652,
+    "of": 30
+   },
+   "A9.time|S.C1|gpt-5.4-mini-2026-03-17": {
+    "alarms": 0,
+    "cp_upper_90": 0.07388127187120652,
+    "of": 30
+   },
+   "A9.time|S.C2|claude-sonnet-4-6": {
+    "alarms": 0,
+    "cp_upper_90": 0.07388127187120652,
+    "of": 30
+   },
+   "A9.time|S.C2|gpt-5.4-mini-2026-03-17": {
+    "alarms": 0,
+    "cp_upper_90": 0.07388127187120652,
+    "of": 30
+   },
+   "A9.time|S.C3|claude-sonnet-4-6": {
+    "alarms": 0,
+    "cp_upper_90": 0.07388127187120652,
+    "of": 30
+   },
+   "A9.time|S.C3|gpt-5.4-mini-2026-03-17": {
+    "alarms": 0,
+    "cp_upper_90": 0.07388127187120652,
+    "of": 30
+   }
+  },
+  "look": 1,
+  "sets_no_state": true,
+  "splits": 30,
+  "what": "an exhaustive R-only split, reviewers' round 1 on reader 1.1: every ordered split of R's runs of repetitions 1 to r into two disjoint arms of two (30 for r = 5), the same repetitions in every sealed block and model, read at look 1, the one look two runs per arm fill; every other run as it ran; R's whole run with no rating kept on R's side. A diagnostic printed beside the A5 and A9 lines: it sets no state and calibrates no line, since with no alarm its 90% upper bound is 7.4% at r = 5, above the threshold, and a calibration by it is a \u00a76 change (vens-kpi 1.2)"
+ },
+ "runs_pooled": 180,
+ "simulations": 1000,
+ "stage": 3,
+ "threshold": 0.05
+}

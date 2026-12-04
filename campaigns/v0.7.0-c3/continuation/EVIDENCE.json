@@ -1,0 +1,10 @@
+{
+  "evidence": "P1",
+  "label": "P1 indicative continuation of v0.7.0-c3; cumulative reading through stage 3; outside the frozen stopping protocol",
+  "applies_to": [
+    "raw-labelled/stage-2/result.json",
+    "raw-labelled/stage-3/result.json"
+  ],
+  "reader_fields": "stage_label and evidence inside those files are the 1.0 reader's own fields, kept as read",
+  "approved": "2026-12-01"
+}

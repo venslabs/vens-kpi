@@ -1,0 +1,92 @@
+{
+ "checks": {
+  "completion": {
+   "a7_results": 0,
+   "complete": 1904,
+   "not_final": [],
+   "pass": true,
+   "runs": 1904,
+   "timed_out": 0
+  },
+  "device": {
+   "allowed": 0,
+   "pass": true,
+   "resolved": [
+    {
+     "attempt": 1,
+     "failure": "provider unreachable from the proxy",
+     "run": "r2/00780"
+    }
+   ],
+   "standing": []
+  },
+  "mechanical": {
+   "A1": {
+    "violations": 0
+   },
+   "A2": {
+    "violations": 0
+   },
+   "A8": {
+    "violations": 0
+   },
+   "exit": 0,
+   "frozen_reader_sha256": "41f84b99cfdaad7c26923b24f4a60d86253b06271b64139bcf9700bb339495de",
+   "pass": true,
+   "reader_hash_matches": true,
+   "reader_sha256": "41f84b99cfdaad7c26923b24f4a60d86253b06271b64139bcf9700bb339495de",
+   "runs": 1904,
+   "setup": 0,
+   "stub": false,
+   "unchecked": 94,
+   "violations": [],
+   "violations_found": 0
+  },
+  "spend": {
+   "estimated": 68.9054,
+   "over": [],
+   "pass": true,
+   "ratio_max": 2.0,
+   "usd": 50.436209
+  },
+  "usage": {
+   "attempts": 1905,
+   "killed_in_flight": [],
+   "not_measured": [
+    {
+     "attempt": 1,
+     "run": "r2/00780",
+     "usd_not_measured": {
+      "claude-sonnet-4-6: request sent, no answer": 1
+     }
+    }
+   ],
+   "pass": false,
+   "unanswered_completed": [
+    {
+     "attempt": 1,
+     "run": "r2/00874",
+     "usd_not_measured": {
+      "claude-sonnet-4-6: request sent, no answer": 1
+     }
+    },
+    {
+     "attempt": 1,
+     "run": "r2/00909",
+     "usd_not_measured": {
+      "gpt-5.4-mini-2026-03-17: request sent, no answer": 1
+     }
+    }
+   ]
+  }
+ },
+ "name": "stage-1",
+ "pass": false,
+ "reps": [
+  1,
+  2
+ ],
+ "runs": 1904,
+ "stage": 1,
+ "t": "2026-12-01T10:28:34.589660Z"
+}

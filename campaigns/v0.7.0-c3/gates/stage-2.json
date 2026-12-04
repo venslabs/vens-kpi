@@ -1,0 +1,63 @@
+{
+ "checks": {
+  "completion": {
+   "a7_results": 0,
+   "complete": 952,
+   "not_final": [],
+   "pass": true,
+   "runs": 952,
+   "timed_out": 0
+  },
+  "device": {
+   "allowed": 0,
+   "pass": true,
+   "resolved": [],
+   "standing": []
+  },
+  "mechanical": {
+   "A1": {
+    "violations": 0
+   },
+   "A2": {
+    "violations": 0
+   },
+   "A8": {
+    "violations": 0
+   },
+   "exit": 0,
+   "frozen_reader_sha256": "41f84b99cfdaad7c26923b24f4a60d86253b06271b64139bcf9700bb339495de",
+   "pass": true,
+   "reader_hash_matches": true,
+   "reader_sha256": "41f84b99cfdaad7c26923b24f4a60d86253b06271b64139bcf9700bb339495de",
+   "runs": 952,
+   "setup": 0,
+   "stub": false,
+   "unchecked": 38,
+   "violations": [],
+   "violations_found": 0
+  },
+  "spend": {
+   "estimated": 34.4527,
+   "over": [],
+   "pass": true,
+   "ratio_max": 2.0,
+   "usd": 25.478379
+  },
+  "usage": {
+   "attempts": 952,
+   "killed_in_flight": [],
+   "not_measured": [],
+   "pass": true,
+   "unanswered_completed": [],
+   "unanswered_device_resolved": []
+  }
+ },
+ "name": "stage-2",
+ "pass": true,
+ "reps": [
+  3
+ ],
+ "runs": 952,
+ "stage": 2,
+ "t": "2026-12-01T21:42:08.396543Z"
+}
