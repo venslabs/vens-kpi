@@ -1,0 +1,16 @@
+{
+  "aggregate": "89bf1b060351f2cd4e2327054bac4c38904dc16828a7e2bbbdfd95ad248560f7",
+  "files": {
+    "c1.yaml": "8c851ee79b029f0220449f7a043c433674cdded2c2099d0dd69cb4758c9ac5c7",
+    "c2.yaml": "8918c1fb23b14c6af55309f21e2f9ac612e9f6931b0247853ce8e74d9bcbeebe",
+    "c3.yaml": "33ceb69107a08df181a5756b7248f6cbd7ce2e97b073cfdc309f4c975b15ab5b",
+    "labels.jsonl": "bc5dceff32a8609cd1a89cdb899e33cd7672b91cd6850667c9cee65304997d41",
+    "main.trivy.json": "7ec6d7452481e9bb72c9fdc3dba511fde018733f05a2ed90973a8f6f311289b7",
+    "selection.json": "c2b49b0e0b08c5b5c9ba6500592f7d3c4bc739b3f88cfb6c308803387ed28faf",
+    "sentinel-labels.jsonl": "0f120f42ea380d0cd2ce86eb1dc6623849a49bfa2d3aa6f2de4ff62e0fc2d764",
+    "sentinels-selection.json": "7cef398d25431a7416e89c974e9c97624177c4828b4bfaf11b763d050071717e",
+    "sentinels.trivy.json": "b9bc17566d685f68220862fa5fe80a0cf8c0ee5aeec912a48456e26f86400b51"
+  },
+  "format": "vens-kpi/1.0/commitments",
+  "set": "sealed-v0.7.0-c3"
+}
